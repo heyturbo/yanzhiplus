@@ -1,0 +1,250 @@
+    /* 英文数字字体 - 使用系统默认 Times New Roman 避免版权问题 */
+    body {
+        text-align: center;
+        font-family: 'Times New Roman', serif;
+        background-color: #9e8466;
+    }
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background-color: #285374;
+    }
+
+    button {
+      border: 1px solid #6F391C;
+      background: linear-gradient(to bottom, #E47F47, #CE6633, #963D1C);
+      box-shadow: inset 0px 0px 2px 1px #87431F;
+      font-size: 12px;
+      border-radius: 5px;
+      color: #F9DE9B;
+      padding: 6px 2px;
+      cursor: pointer;
+      transition: transform 0.1s, box-shadow 0.1s;
+    }
+
+    .asset {
+    background: #69482B;
+    padding: 2px 2px;
+    box-shadow: inset 0px 0px 2px 0px #69482B;
+    border: 1px solid #6f391c;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    text-align: center;
+    align-items: center;
+    font-size: 14px;
+    }
+
+    .container {
+      display: flex;
+      height: auto;
+      width: 520px;
+      margin: 0 auto;
+      background-color: #285374;
+      box-shadow: 0 0 10px 0px rgb(0 0 0 / 40%);
+      flex-direction: column;
+    }
+    .button-container {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: center;
+    }
+
+    .result-container {
+      font-size: 20px;
+      padding: 15px;
+      flex-direction: column;
+      display: flex;
+      font-size: 13px;
+      height: 128px;
+      width: auto;
+      justify-content: space-between;
+      color: rgba(0, 0, 0, 0.8);
+      align-items: flex-start;
+      line-height: 20px;
+      text-align: left;
+    }
+
+    .special {
+      color: red;
+      font-weight: bold;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.8);
+      color: gold;
+      font-size: 48px;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.5s;
+    }
+
+    .overlay.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0, 0, 0, 0.4);
+    }
+
+    .modal-content {
+      background-color: #fefefe;
+      margin: 15% auto;
+      padding: 20px;
+      border: 1px solid #888;
+      width: 80%;
+      text-align: center;
+    }
+
+    .close {
+      color: #aaa;
+      float: right;
+      font-size: 28px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .close:hover,
+    .close:focus {
+      color: black;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .info-container {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      border: 1.5px solid #6d5b46;
+      padding: 5px;
+      gap: 5px;
+    }
+    .top-container {
+      padding: 5px;
+      text-align: center;
+      background-image: url(https://pic.imgdb.cn/item/66bf32d9d9c307b7e9995d58.png);
+      background-repeat: repeat;
+      background-size: contain;
+      color: #E3A73B;
+      cursor: pointer;
+      box-shadow: inset 0px 1px 2px 0px #E3A73B;
+      border: 1px solid black;
+    }
+    .mock-button-panel {
+      height: 85px;
+      background-image: url(https://pic1.imgdb.cn/item/67892485d0e0a243d4f4f633.png);
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+    .second-top-container {
+      height: 500px;
+      padding: 5px;
+      background-image: url(https://pic.imgdb.cn/item/663885620ea9cb14033e4f6e.png);
+      background-repeat: repeat;
+      background-size: auto;
+      border-width: 10px;
+      border-style: solid;
+      border-color: transparent;
+      border-image: url(https://pic1.imgdb.cn/item/6789237ed0e0a243d4f4f4ec.png) 20 / 1 / 0 round;
+    }
+    .low-content-container {
+      border: 2px solid #9e8466;
+      margin-top: 5px;
+      border-radius: 2px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 10px;
+      height: auto;
+    }
+    .description-box {
+      width: 48%;
+      background-image: url(https://pic1.imgdb.cn/item/6789279bd0e0a243d4f4f763.png);
+      background-size: contain;
+      background-repeat: no-repeat;
+      height: 305px;
+    }
+    .operate-panel {
+      width: 53%;
+      background-image: url(https://pic1.imgdb.cn/item/67892bbfd0e0a243d4f4f7b0.png);
+      background-size: contain;
+      background-repeat: no-repeat;
+      height: 305px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+    .end-bar {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      height: 50px;
+      margin: 10px;
+      align-items: center;
+    }
+    .remainings {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+      align-items: center;
+      height: 100%;
+      gap: 5px;
+    }
+    .bounty-info {
+      background: rgba(0, 0, 0, 0.1);
+      padding: 5px;
+      background-image: url(https://pic.imgdb.cn/item/663885620ea9cb14033e4f6e.png);
+      background-repeat: repeat;
+      background-size: auto;
+      border-width: 10px;
+      border-style: solid;
+      border-color: transparent;
+      border-image: url(https://pic1.imgdb.cn/item/6789237ed0e0a243d4f4f4ec.png) 20 / 1 / 0 round;
+      position: relative;
+      width: 490px;
+      display: none;
+      z-index: 9999;
+    }
+    .record-area {
+      display: flex;
+      gap: 5px;
+      justify-content: center;
+      z-index: 9999;
+      position: relative;
+      flex-direction: row;
+      align-items: center;
+      width: auto;
+      font-size: 12px;
+      background-image: url(https://pic.imgdb.cn/item/663885620ea9cb14033e4f6e.png);
+      background-repeat: repeat;
+      background-size: auto;
+      border-width: 10px;
+      border-style: solid;
+      border-color: transparent;
+      border-image: url(https://pic1.imgdb.cn/item/6789237ed0e0a243d4f4f4ec.png) 20 / 1 / 0 round;
+    }
+
+  .record-detail {
+    display: flex;
+    flex-direction: column;
+  }

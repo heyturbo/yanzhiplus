@@ -1,0 +1,55 @@
+    :root {
+      --primary-grad-start: #6a82fb; --primary-grad-end: #fc5c7d;
+      --text-color: #333; --bg-light: #ffffff; --bg-grey: #f7f8fc;
+      --border-color: #eef0f5; --progress-bar-bg: #e9ecef;
+    }
+    /* 移动端体验优化 */
+    html, body {
+      overscroll-behavior-y: contain; /* 禁止下拉刷新 */
+    }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #434343, #000000);
+      display: flex; justify-content: center; align-items: center;
+      min-height: 100vh; padding: 20px; box-sizing: border-box;
+    }
+    .game-container { position: relative; max-width: 450px; width: 100%; }
+    .game-box {
+      background: var(--bg-light); padding: 25px; border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2); width: 100%; text-align: center;
+      display: none; box-sizing: border-box;
+    }
+    #turningPointNotifier {
+      position: absolute; top: -15px; left: 50%; transform: translateX(-50%);
+      background: linear-gradient(120deg, #ffc3a0, #ffafbd); color: #a54e2a;
+      padding: 8px 20px; border-radius: 20px; font-weight: 700;
+      cursor: pointer; z-index: 1001; box-shadow: 0 0 15px #ffc3a0;
+      animation: pulse-glow 1.5s infinite alternate; display: none;
+    }
+    @keyframes pulse-glow { from { box-shadow: 0 0 5px #ffc3a0; } to { box-shadow: 0 0 25px #ffafbd, 0 0 10px #fff; } }
+
+    h1 { margin: 0 0 20px; font-size: 28px; background: linear-gradient(120deg, var(--primary-grad-start), var(--primary-grad-end)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .status-panel { background: var(--bg-grey); border-radius: 12px; padding: 15px; margin-bottom: 20px; border: 1px solid var(--border-color); }
+    .total-reward-display { font-size: 32px; font-weight: 700; margin-bottom: 10px; }
+    .progress-bar-container { background: var(--progress-bar-bg); border-radius: 10px; height: 20px; margin: 10px 0; overflow: hidden; position: relative; }
+    .progress-bar { background: linear-gradient(90deg, #90f7ec, #32ccbc); height: 100%; width: 0%; border-radius: 10px; transition: width 0.5s ease; }
+    .progress-bar-text { position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #333; font-weight: 600; }
+    .sub-stats { display: flex; justify-content: space-around; font-size: 15px; color: #555; }
+    .debt-status { color: #e53935; font-weight: 600; }
+
+    button { padding: 12px 18px; margin: 8px 4px; font-size: 16px; border: none; border-radius: 10px; color: white; cursor: pointer; transition: all 0.3s; font-weight: 500; }
+    .action-buttons button, .modal-content button { background: linear-gradient(120deg, #6a82fb, #fc5c7d); }
+    .action-buttons button:hover:not(:disabled), .modal-content button:hover:not(:disabled) { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(106, 130, 251, 0.4); }
+    button:disabled { background: #ccc !important; cursor: not-allowed !important; transform: none !important; box-shadow: none !important; }
+    .upgrade-btn { background: linear-gradient(120deg, #84fab0, #8fd3f4); display: flex; justify-content: space-between; align-items: center; box-sizing: border-box; }
+    .upgrade-btn:hover:not(:disabled) { box-shadow: 0 4px 10px rgba(135, 221, 240, 0.6); }
+
+    #log { margin-top: 20px; padding: 10px; background: var(--bg-grey); border-radius: 10px; text-align: left; max-height: 150px; overflow-y: auto; font-size: 13px; border: 1px solid var(--border-color); }
+    #log p { margin: 6px 0; padding: 0 5px; line-height: 1.5; }
+
+    .modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: flex; justify-content: center; align-items: center; z-index: 1000; padding: 20px; box-sizing: border-box; backdrop-filter: blur(5px); }
+    .modal-content { background: white; padding: 30px; border-radius: 15px; max-width: 500px; width: 100%; text-align: center; }
+    .modal-content h2 { margin-top: 0; } .modal-content p { color: #666; line-height: 1.6; }
+    .choice-btn { display: block; width: 100%; margin: 10px 0 !important; text-align: left; }
+    .choice-btn small { display: block; font-weight: normal; font-size: 13px; opacity: 0.8; }
+    #evaluationText { text-align: left; white-space: pre-wrap; margin-bottom: 20px; max-height: 50vh; overflow-y: auto; }
